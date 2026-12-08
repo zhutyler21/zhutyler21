@@ -5,14 +5,6 @@
 - 目前，我正在研究创作好玩的AI智能体。我相信我可以将AI的好玩和实用的一面展现给大家，打造出兼具创造力、美感和便捷性的产品，从而丰富我们的生活。
 - 我期待着与大家交流和分享，一起探索AI时间线上的无穷可能! 🚀
 
-## 📈 Github统计
-![Tyler的Github统计](https://github-readme-stats.vercel.app/api?username=zhutyler21&show_icons=true&theme=radical)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zhutyler21/zhutyler21/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zhutyler21/zhutyler21/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/zhutyler21/zhutyler21/output/github-contribution-grid-snake.svg">
-</picture>
 
 ## 📣 社交媒体
 - ▶ [YouTube](https://youtube.com/@AIGeniusMinds)这里边是我关于AI绘图的思考和想法。
